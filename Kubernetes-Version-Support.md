@@ -1,0 +1,1 @@
+See [the Cryostat Operator wiki](https://github.com/cryostatio/cryostat-operator/wiki/Kubernetes-Version-Support).
